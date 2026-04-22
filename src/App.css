@@ -1,0 +1,161 @@
+/* Umumiy sozlamalar */
+body {
+  margin: 0;
+  background-color: #111111;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* NAVBAR - Yangilangan modern ko'rinish */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10%;
+  background: rgba(30, 30, 30, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #2a2a2a;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-logo {
+  font-weight: 800;
+  color: #2ecc71;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  background: rgba(46, 204, 113, 0.1);
+  color: #2ecc71;
+}
+
+/* KONTINERLAR */
+.portfolio-container {
+  padding: 40px 10%;
+  flex: 1;
+}
+
+.portfolio-wrapper {
+  display: flex;
+  gap: 40px;
+}
+
+/* SIDEBAR */
+.sidebar {
+  flex: 1;
+  background-color: #1e1e1e;
+  padding: 30px;
+  border-radius: 24px;
+  border: 1px solid #2a2a2a;
+  text-align: center;
+  height: fit-content;
+}
+
+.profile-img {
+  width: 140px;
+  height: 140px;
+  background: #333;
+  border-radius: 20px;
+  margin: 0 auto 20px;
+  overflow: hidden;
+  border: 1px solid #444;
+}
+
+/* ASOSIY QISM */
+.main-content {
+  flex: 2.5;
+}
+
+.green-line {
+  width: 50px;
+  height: 5px;
+  background-color: #2ecc71;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+/* KARTALAR */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.skill-card {
+  background-color: #1e1e1e;
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid #2a2a2a;
+  display: flex;
+  gap: 15px;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  border-color: #2ecc71;
+  transform: translateY(-5px);
+}
+
+/* TUGMALAR */
+.btn-contact {
+  background-color: #2ecc71;
+  color: black;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-contact:hover {
+  background-color: #27ae60;
+  box-shadow: 0 4px 15px rgba(46, 204, 113, 0.3);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 30px;
+  background-color: #1a1a1a;
+  border-top: 1px solid #2a2a2a;
+  color: #555;
+}
+
+@media (max-width: 900px) {
+  .portfolio-wrapper { flex-direction: column; }
+  .navbar { flex-direction: column; gap: 15px; }
+}
