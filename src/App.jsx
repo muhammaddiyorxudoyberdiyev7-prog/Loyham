@@ -1,8 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Link, NavLink } from 'react-router-dom';
 import './App.css';
-
-// --- NAVBAR ---
 const Navbar = () => (
   <nav className="navbar">
     <Link to="/" className="nav-logo">Garvirt.uz</Link>
@@ -13,8 +11,6 @@ const Navbar = () => (
     </ul>
   </nav>
 );
-
-// --- HOME SAHIFASI ---
 const Home = () => (
   <div className="portfolio-container">
     <div className="portfolio-wrapper">
@@ -52,7 +48,6 @@ const Home = () => (
   </div>
 );
 
-// --- KURSLAR SAHIFASI ---
 const Kurslar = () => (
   <div className="portfolio-container">
     <h1 className="section-title">O'quv Kurslari</h1>
@@ -94,7 +89,7 @@ const Kurslar = () => (
   </div>
 );
 
-// --- ALOQA SAHIFASI ---
+
 const Aloqa = () => (
   <div className="portfolio-container" style={{textAlign: 'center'}}>
     <h1 className="section-title">Bog'lanish</h1>
@@ -103,20 +98,18 @@ const Aloqa = () => (
       <div className="skill-card" style={{flexDirection: 'column', padding: '30px', alignItems: 'center'}}>
         <h4 style={{color: '#2ecc71', marginBottom: '10px'}}>Telefon Raqam</h4>
         <p style={{fontSize: '24px', fontWeight: 'bold'}}>+998 (90) 123-45-67</p>
-        <p style={{fontSize: '13px', color: '#555', marginTop: '10px'}}>Darslar bo'yicha qo'ng'iroq qiling</p>
+        <p style={{fontSize: '13px', color: '#555', marginTop: '10px'}}>Kurslar bo'yicha qo'ng'iroq qiling</p>
       </div>
     </div>
   </div>
 );
 
-// --- FOOTER ---
 const Footer = () => (
   <footer className="footer">
     <p>&copy; 2026 Muhammadiyor X. Barcha huquqlar himoyalangan.</p>
   </footer>
 );
 
-// --- ASOSIY APP ---
 function App() {
   return (
     <Router>
